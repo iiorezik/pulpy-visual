@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pulpyvisual",
+  "version": "${version}",
+  "name": "Pulpy Visual",
+  "description": "Pulpy Visual — набор визуальных эффектов с чёрно-белым меню и сакурой.",
+  "authors": ["Pulpy"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.pulpy.visual.PulpyVisual"]
+  },
+  "mixins": ["pulpyvisual.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21.4 <=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
